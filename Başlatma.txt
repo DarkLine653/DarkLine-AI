@@ -1,0 +1,2 @@
+Ollama Başlat: ollama run phi
+Uygulamayı Çalıştır: python darkline.py
